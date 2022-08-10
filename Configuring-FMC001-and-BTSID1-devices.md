@@ -1,0 +1,13 @@
+### Devices of our interest
+
+Our solution for asset location technology consists of two devices. These devices provide either GPS location of an asset (e.g. ambulance) or relative position of an asset (e.g. defibrillator in ambulance) to its GPS-enabled "neighbour". We use teltonika GPS trackers `FMC001` and bluetooth `BTSID1` Eye Beacons for these purposes.
+
+### Beacons configuration
+
+Even though beacon configuration is simple, it is worth mentioning for better understanding. Download and install teltonika's EYE APP for your Android / iOs device and enable bluetooth. Beacon should be placed not far from the mobile device. It will be soon recognised -- tap on it and enter 123456 PIN.
+
+It is recommended to update firmware for the beacon (the latest version as of time of writing is 1.2.8) if there is an update available. Then tap `Configure` and change `Advertising interval settings` to `Interval 3 (s)` -- this is to extend the beacon's battery lifetime but still preserve good connectivity. Leave `Eddystone` protocol as is -- it is better than iBeacon; more modern and better supported around. Also change neither `Device name settings` nor `iBeacon / Eddystone settings` in `Advanced settings`. We will not be using them for beacon identification -- MAC address is sufficient enough for that purpose. Also leave `Power signal settings` unchanged. This is supposed to greatly influence connectivity. Tap the `SAVE` button and then `Leave` button at the top right corner.
+
+Continue with other beacons. They can be matched by MAC addresses if many: i.e. compare the last couple of symbols (`...:7E:7D`) in `Devices near me` list with `MAC` symbols, printed on a device (or use QR code to read `MAC`). Please note that MAC addresses are only visible on Android version of EYE APP. Also Android EYE APP supports devices with iBeacon protocol, unlike iOs one.
+
+It is sometimes challenging to find beacons in EYE APP. However, if paired using PIN, the connection is rather stable. Larger `Advertising interval` causes worse finding capabilities. Please be patient and pair as quickly as possible once the beacon is found.
