@@ -92,3 +92,9 @@ Press `Save to device` button and then `OK`.
 ![Selection_627](https://user-images.githubusercontent.com/2635290/183989720-3af8fb18-d7c8-4e8c-bf80-cce0f03089ee.png)
 
 Press `Save to device` button and then `OK`.
+
+### Observe packets
+
+Check with Arsen to register FMC001 device in http://gps.teltonika.ua/, go to this site and its `Messages` tab. Choose `From / To` for today and observe recently sent packets.
+
+![Selection_628](https://user-images.githubusercontent.com/2635290/183991356-fc45ad73-389f-4cd8-9e61-00851cda1b08.png)
