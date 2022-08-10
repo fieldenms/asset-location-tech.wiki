@@ -1,8 +1,8 @@
-### Devices of our interest
+## Devices of our interest
 
 Our solution for asset location technology (hardware part) consists of two types of devices. These devices provide either GPS location of an asset (e.g. ambulance) or relative position of an asset (e.g. defibrillator in ambulance) to its GPS-enabled "neighbour". We use Teltonika GPS trackers `FMC001` and bluetooth `BTSID1` Eye Beacons for these purposes.
 
-### Beacons configuration (BTSID1)
+## Beacons configuration (BTSID1)
 
 Even though beacon configuration is simple, it is worth explaining for better understanding. Firstly, download and install Teltonika's EYE APP for your Android / iOs device and enable bluetooth. Beacon should be placed not far from the mobile device. It will be soon recognised -- tap on it and enter 123456 PIN.
 
@@ -20,7 +20,7 @@ Continue with other beacons. They can be matched by MAC addresses if many: i.e. 
 
 It is sometimes challenging to find beacons in EYE APP. However, if paired using PIN, the connection is rather stable. Larger `Advertising interval` causes worse finding capabilities. Please be patient and pair as quickly as possible once the beacon is found.
 
-### Teltonika configurator (FMC001)
+## Teltonika configurator (FMC001)
 
 Download zip file from https://wiki.teltonika-gps.com/view/Teltonika_Configurator_versions#For_FMC001 official site and unzip it into Windows environment. The minimal version is `Teltonika.Configurator_1.7.22_B.3.27_R.21`. Then follow https://wiki.teltonika-gps.com/view/FMC001_First_Start#How_to_install_USB_drivers_.28Windows.29 installation guide i.e. install `TeltonikaCOMDriver.exe` and `MS .NET Framework 4.6.2`. On different systems running may fail with different errors. Please ensure 4.6.2 or similar version of .NET is used (e.g. 4.8). Also, sometimes it is not required to install `TeltonikaCOMDriver.exe` manually, but to do that when opening the configurator. Also, FMC001 can be connected through bluetooth.
 
@@ -29,3 +29,15 @@ Download zip file from https://wiki.teltonika-gps.com/view/Teltonika_Configurato
 Power-up FMC001 and connect to Windows through USB cable. Open the configurator and observe connected device. If there is a message `Unable to find driver installation...` press `NO`. Tap on the device.
 
 ![Selection_608](https://user-images.githubusercontent.com/2635290/183971438-b09c44c5-8b8f-4d48-be26-869a63a57c0e.png)
+
+### System
+
+Go to System tab and change:
+
+* `Data Protocol` to `Codec 8 Extended`
+* `Records Saving/Sending Without TS` to `Always` (for testing)
+* `Sleep Settings` to `Disable` (for testing)
+
+![Selection_621](https://user-images.githubusercontent.com/2635290/183980698-2cb30c74-abb8-4be2-b91d-a506503fe411.png)
+
+Press `Save to device` button and then `OK`.
