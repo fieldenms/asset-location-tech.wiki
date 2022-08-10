@@ -41,3 +41,12 @@ Go to System tab and change:
 ![Selection_621](https://user-images.githubusercontent.com/2635290/183980698-2cb30c74-abb8-4be2-b91d-a506503fe411.png)
 
 Press `Save to device` button and then `OK`.
+
+### GPRS
+
+* `APN` to `internet`
+* `Domain` to `77.123.137.99` (for testing in http://gps.teltonika.ua/)
+* `Port` to `21965` (for testing in http://gps.teltonika.ua/)
+
+![Selection_622](https://user-images.githubusercontent.com/2635290/183982185-b83cbc16-dd25-44b5-97dd-9e18f8396c1a.png)
+
