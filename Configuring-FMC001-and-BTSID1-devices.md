@@ -76,3 +76,9 @@ Press `Save to device` button and then `OK`.
 * `Beacons Capturing Configuration` in the first line enter following values: `EddyStone`, `AAFE0000`, `9`, `3`, `0`, `0`, `48`, `2`, `MAC Address`
 
 ![Selection_626](https://user-images.githubusercontent.com/2635290/183988322-90f55b9f-dad0-4e88-b7e2-fd70214ea104.png)
+
+### I/O
+
+* all params change to `None`, except `External Voltage` (for testing)
+
+![Selection_627](https://user-images.githubusercontent.com/2635290/183989720-3af8fb18-d7c8-4e8c-bf80-cce0f03089ee.png)
