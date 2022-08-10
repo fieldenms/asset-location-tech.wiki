@@ -50,3 +50,11 @@ Press `Save to device` button and then `OK`.
 
 ![Selection_622](https://user-images.githubusercontent.com/2635290/183982185-b83cbc16-dd25-44b5-97dd-9e18f8396c1a.png)
 
+### Data Acquisition
+
+* `On Stop` + `Min Period` + `Home` to `60`
+* `On Stop` + `Send Period` + `Home` to `5`
+* `Moving` + `Min Period` + `Home` to `60`
+* `Moving` + `Send Period` + `Home` to `5`
+
+![Selection_623](https://user-images.githubusercontent.com/2635290/183984297-5a83c68a-2331-4480-ab02-770dbf0c5aa7.png)
