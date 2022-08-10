@@ -58,3 +58,9 @@ Press `Save to device` button and then `OK`.
 * `Moving` + `Send Period` + `Home` to `5`
 
 ![Selection_623](https://user-images.githubusercontent.com/2635290/183984297-5a83c68a-2331-4480-ab02-770dbf0c5aa7.png)
+
+### Bluetooth
+
+* `BT Radio` to `Enable (hidden)` (for security)
+
+![Selection_624](https://user-images.githubusercontent.com/2635290/183985560-1b05298b-f52f-4b88-ac14-742fe146484c.png)
