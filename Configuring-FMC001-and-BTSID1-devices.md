@@ -64,3 +64,15 @@ Press `Save to device` button and then `OK`.
 * `BT Radio` to `Enable (hidden)` (for security)
 
 ![Selection_624](https://user-images.githubusercontent.com/2635290/183985560-1b05298b-f52f-4b88-ac14-742fe146484c.png)
+
+### Beacon List
+
+* `Beacon Detection` to `All`
+* `Beacon Record` to `Periodic` (to enable records with different rssi, not only appear / dissappear ones)
+* `Becon Mode` to `Advanced`
+
+![Selection_625](https://user-images.githubusercontent.com/2635290/183988268-3a9b4f8a-df2c-4973-948b-4bc6d0ee7fa5.png)
+
+* `Beacons Capturing Configuration` in the first line enter following values: `EddyStone`, `AAFE0000`, `9`, `3`, `0`, `0`, `48`, `2`, `MAC Address`
+
+![Selection_626](https://user-images.githubusercontent.com/2635290/183988322-90f55b9f-dad0-4e88-b7e2-fd70214ea104.png)
