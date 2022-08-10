@@ -26,4 +26,6 @@ Download zip file from https://wiki.teltonika-gps.com/view/Teltonika_Configurato
 
 ![Selection_606](https://user-images.githubusercontent.com/2635290/183965712-a6f46c19-5f8a-4879-a197-c3f1c5187db9.png)
 
-Power-up FMC001 and connect to Windows through USB cable. Open the configurator and tap on the connected device.
+Power-up FMC001 and connect to Windows through USB cable. Open the configurator and observe connected device. If there is a message `Unable to find driver installation...` press `NO`. Tap on the device.
+
+![Selection_608](https://user-images.githubusercontent.com/2635290/183971438-b09c44c5-8b8f-4d48-be26-869a63a57c0e.png)
