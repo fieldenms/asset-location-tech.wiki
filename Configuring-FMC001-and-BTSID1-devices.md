@@ -22,8 +22,8 @@ It is sometimes challenging to find beacons in EYE APP. However, if paired using
 
 ### Teltonika configurator (FMC001)
 
-Download zip file from https://wiki.teltonika-gps.com/view/Teltonika_Configurator_versions#For_FMC001 official site and unzip it into Windows environment. The minimal version is `Teltonika.Configurator_1.7.22_B.3.27_R.21`. Then follow https://wiki.teltonika-gps.com/view/FMC001_First_Start#How_to_install_USB_drivers_.28Windows.29 installation guide i.e. install `TeltonikaCOMDriver.exe` and `MS .NET Framework 4.6.2`. On different systems running may fail with different errors. Please ensure 4.6.2 or similar version of .NET is used (e.g. 4.8). Also, sometimes it is not required to install `TeltonikaCOMDriver.exe` manually, but to do that when opening the configurator. Also, FMC001 can be connected through bluetooth (not checked).
+Download zip file from https://wiki.teltonika-gps.com/view/Teltonika_Configurator_versions#For_FMC001 official site and unzip it into Windows environment. The minimal version is `Teltonika.Configurator_1.7.22_B.3.27_R.21`. Then follow https://wiki.teltonika-gps.com/view/FMC001_First_Start#How_to_install_USB_drivers_.28Windows.29 installation guide i.e. install `TeltonikaCOMDriver.exe` and `MS .NET Framework 4.6.2`. On different systems running may fail with different errors. Please ensure 4.6.2 or similar version of .NET is used (e.g. 4.8). Also, sometimes it is not required to install `TeltonikaCOMDriver.exe` manually, but to do that when opening the configurator. Also, FMC001 can be connected through bluetooth.
 
 ![Selection_606](https://user-images.githubusercontent.com/2635290/183965712-a6f46c19-5f8a-4879-a197-c3f1c5187db9.png)
 
-
+Power-up FMC001 and connect to Windows through USB cable. Open the configurator and tap on the connected device.
