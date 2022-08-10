@@ -50,6 +50,8 @@ Press `Save to device` button and then `OK`.
 
 ![Selection_622](https://user-images.githubusercontent.com/2635290/183982185-b83cbc16-dd25-44b5-97dd-9e18f8396c1a.png)
 
+Press `Save to device` button and then `OK`.
+
 ### Data Acquisition
 
 * `On Stop` + `Min Period` + `Home` to `60`
@@ -59,11 +61,15 @@ Press `Save to device` button and then `OK`.
 
 ![Selection_623](https://user-images.githubusercontent.com/2635290/183984297-5a83c68a-2331-4480-ab02-770dbf0c5aa7.png)
 
+Press `Save to device` button and then `OK`.
+
 ### Bluetooth
 
 * `BT Radio` to `Enable (hidden)` (for security)
 
 ![Selection_624](https://user-images.githubusercontent.com/2635290/183985560-1b05298b-f52f-4b88-ac14-742fe146484c.png)
+
+Press `Save to device` button and then `OK`.
 
 ### Beacon List
 
@@ -77,8 +83,12 @@ Press `Save to device` button and then `OK`.
 
 ![Selection_626](https://user-images.githubusercontent.com/2635290/183988322-90f55b9f-dad0-4e88-b7e2-fd70214ea104.png)
 
+Press `Save to device` button and then `OK`.
+
 ### I/O
 
 * all params change to `None`, except `External Voltage` (for testing)
 
 ![Selection_627](https://user-images.githubusercontent.com/2635290/183989720-3af8fb18-d7c8-4e8c-bf80-cce0f03089ee.png)
+
+Press `Save to device` button and then `OK`.
