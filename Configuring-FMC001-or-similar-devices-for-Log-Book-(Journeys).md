@@ -1,5 +1,7 @@
 ### System
    * in `GNSS Source` enable `Galileo` (_this adds additional satellites and improves connectivity_ https://en.wikipedia.org/wiki/Galileo_(satellite_navigation))
+   * in `Ignition Source` enable `Engine RPM` (this adds to stability of Ignition when its actually turned ON; i.e. it does not show Ignition OFF during trip)
+     sms: [  setparam 101:12] (https://wiki.teltonika-gps.com/view/Template:FMB_Device_Family_Parameter_list#Trip.2FOdometer)
 ### GPRS
    * `APN` to something (i.e. `internet` for Kyivstar)
    * `Domain` to `x1.xx5.x3.xx2`
@@ -9,6 +11,7 @@
    * `Eventual Records` -> `Enable`
    * `Mode` -> `Continuous`
    * `Odometer Value` -> `123456` (odometer value in kilometers at the moment of GPS tracker insertion into OBD II interface)
+     sms: [  setparam 11807:123456] (https://wiki.teltonika-gps.com/view/Template:FMB_Device_Family_Parameter_list#Ignition.2Fsettings)
 ### I/O
    (change `Priority` from `None` to `Low`)
    * `Ignition`
