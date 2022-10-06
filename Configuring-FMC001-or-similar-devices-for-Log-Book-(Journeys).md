@@ -8,6 +8,7 @@
    * `Scenario Settings` -> `Low Priority`
    * `Eventual Records` -> `Enable`
    * `Mode` -> `Continuous`
+   * `Odometer Value` -> `123456` (odometer value in kilometers at the moment of GPS tracker insertion into OBD II interface)
 ### I/O
    (change `Priority` from `None` to `Low`)
    * `Ignition`
